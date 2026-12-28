@@ -1,0 +1,11 @@
+[Unit]
+Description=Persist FRU EEPROM MAC addresses into U-Boot environment
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/uboot-mac-env/uboot-mac-env.sh
+SyslogIdentifier=uboot-mac-env
+
+[Install]
+WantedBy=multi-user.target

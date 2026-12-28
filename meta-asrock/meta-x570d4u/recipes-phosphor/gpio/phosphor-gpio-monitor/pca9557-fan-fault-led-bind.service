@@ -1,0 +1,14 @@
+[Unit]
+Description=Bind fan fault LED PCA9557 GPIO expander
+Conflicts=obmc-chassis-poweroff@0.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+# Safe to attempt unconditionally: the script no-ops (via `|| true`) if the
+# chassis is actually off and the device isn't there.
+ExecStart=/usr/libexec/phosphor-gpio-monitor/pca9557-fan-fault-led.sh bind
+SyslogIdentifier=pca9557-fan-fault-led-bind
+
+[Install]
+WantedBy=obmc-chassis-poweron@0.target multi-user.target

@@ -1,0 +1,106 @@
+{
+    "fans": [
+        {
+            "inventory": "/system/chassis/motherboard/fan1",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN1",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm1",
+                    "factor": 52.26
+                }
+            ]
+        },
+        {
+            "inventory": "/system/chassis/motherboard/fan2",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN2",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm2",
+                    "factor": 50.82
+                }
+            ]
+        },
+        {
+            "inventory": "/system/chassis/motherboard/fan3",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN3",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm3",
+                    "factor": 12.82
+                }
+            ]
+        },
+        {
+            "inventory": "/system/chassis/motherboard/fan4",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN4",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm4",
+                    "factor": 12.63
+                }
+            ]
+        },
+        {
+            "inventory": "/system/chassis/motherboard/fan5",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN5",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm6",
+                    "factor": 10.84
+                }
+            ]
+        },
+        {
+            "inventory": "/system/chassis/motherboard/fan6",
+            "functional_delay": 5,
+            "allowed_out_of_range_time": 30,
+            "deviation": 15,
+            "num_sensors_nonfunc_for_fan_nonfunc": 1,
+            "monitor_start_delay": 20,
+            "sensors": [
+                {
+                    "name": "FAN6",
+                    "has_target": true,
+                    "target_interface": "xyz.openbmc_project.Control.FanPwm",
+                    "target_path": "/xyz/openbmc_project/control/fanpwm/Pwm5",
+                    "factor": 11.99
+                }
+            ]
+        }
+    ]
+}

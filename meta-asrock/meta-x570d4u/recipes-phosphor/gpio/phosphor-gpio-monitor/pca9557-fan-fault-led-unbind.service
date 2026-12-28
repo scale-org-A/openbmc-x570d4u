@@ -1,0 +1,12 @@
+[Unit]
+Description=Unbind fan fault LED PCA9557 GPIO expander
+Conflicts=obmc-chassis-poweron@0.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/phosphor-gpio-monitor/pca9557-fan-fault-led.sh unbind
+SyslogIdentifier=pca9557-fan-fault-led-unbind
+
+[Install]
+WantedBy=obmc-chassis-poweroff@0.target

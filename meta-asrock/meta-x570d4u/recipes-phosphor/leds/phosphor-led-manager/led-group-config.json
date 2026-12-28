@@ -1,0 +1,74 @@
+{
+    "leds": [
+        {
+            "group": "fan1_fault",
+            "members": [
+                {
+                    "Name": "fan1_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "fan2_fault",
+            "members": [
+                {
+                    "Name": "fan2_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "fan3_fault",
+            "members": [
+                {
+                    "Name": "fan3_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "fan4_fault",
+            "members": [
+                {
+                    "Name": "fan4_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "fan5_fault",
+            "members": [
+                {
+                    "Name": "fan5_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "fan6_fault",
+            "members": [
+                {
+                    "Name": "fan6_fault",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        },
+        {
+            "group": "enclosure_identify",
+            "members": [
+                {
+                    "Name": "locator",
+                    "Action": "On",
+                    "Priority": "On"
+                }
+            ]
+        }
+    ]
+}
